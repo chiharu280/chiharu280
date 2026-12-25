@@ -1,4 +1,4 @@
-# Hi, I'm Yulin 👋
+# Hi, I'm Chiharu280 👋
 
 An Embedded Systems and Autonomous Driving Algorithm Engineer passionate about computer vision, edge AI deployment, and intelligent vehicles.
 
